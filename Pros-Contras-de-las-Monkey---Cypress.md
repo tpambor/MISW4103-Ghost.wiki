@@ -1,6 +1,6 @@
 Al implementar Monkey-Cypress permite presentar los pros y contras de utilizar estaherramienta de pruebas automatizadas: 
 
-###Pros: 
+## Pros: 
 
 Monkey es una herramienta que ayuda a la eficiencia ya que permite automatizar la generación de pruebas, lo que permitió ahorrar tiempo y recursos en comparación con las pruebas manuales. 
 
@@ -10,7 +10,7 @@ Es una herramienta escalable que genero un gran número de pruebas de forma ráp
 
 Permite la identificación de errores. 
 
-###Contras: 
+## Contras: 
 
 No garantiza que se cubran todos los posibles escenarios de prueba. 
 
