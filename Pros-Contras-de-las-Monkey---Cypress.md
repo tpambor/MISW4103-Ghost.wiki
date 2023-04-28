@@ -2,22 +2,22 @@ Implementar Monkey-Cypress para hacer pruebas aleatorias en Ghost, nos permitió
 
 ## Pros: 
 
-Monkey es una herramienta que ayuda a la eficiencia en el proceso de pruebas, ya que permite automatizar la generación de pruebas, lo que permitió ahorrar tiempo y recursos en comparación con las pruebas manuales. 
+* Ayuda a la eficiencia en el proceso de pruebas, ya que permite automatizar la generación de pruebas, lo que permitió ahorrar tiempo y recursos en comparación con las pruebas manuales. Además, permite usar recursos de máquina que no se estén usando en algún momento del desarrollo.
 
-La cobertura ya que puede generar una gran cantidad de pruebas aleatorias, lo que aumenta la cobertura de prueba y la detección de errores. 
+* Aumenta la cobertura sobre la interfaz gráfica, ya que puede generar una gran cantidad de eventos aleatorios (clics, texto, navegación entre páginas, etc.), lo que permite cubrir aspectos que no son fáciles de imaginar para un tester. 
 
-Es una herramienta escalable que genero un gran número de pruebas de forma rápida y eficiente, lo que es especialmente útil para proyectos de gran envergadura. 
+* Es una herramienta escalable que genero un gran número de pruebas de forma rápida y eficiente, lo que es especialmente útil para proyectos de gran envergadura. 
 
-Permite la identificación de errores. 
+* Permite la identificación de errores, especialmente los relacionados con posibles entradas inválidas o acciones inesperadas del usuario.
 
 ## Contras: 
 
-No garantiza que se cubran todos los posibles escenarios de prueba. 
+* No garantiza que se cubran todos los posibles escenarios de prueba. Muchas veces, a pesar de generar muchos eventos aleatorios, su quedaba "atorado" en una página. Una forma de superar este problema es configurar apropiadamente la distribución de los eventos, por ejemplo, para que cambie de páginas (con "atrás" en el navegador) o aumentando la cantidad de eventos generados para que tenga más probabilidad de salir. 
 
-Fue posible identificar que no se detectaron errores específicos. 
+* No se detectaron errores muy específicos. Son errores generales, como que no está configurado una dimensión o un manejo de excepción, pero no se sabe específicamente por cuál entrada incorrecta o cuál campo, solo se identifica a veces la página donde se produce.
 
-Algunas pruebas generadas no fueron precisas o relevantes 
+* Algunas pruebas generadas no fueron relevantes, por ejemplo al comienzo que se quedaba en la página de login y no podía hacer scroll.
 
-Fue difícil reproducir errores detectados durante las pruebas. 
+* Es difícil reproducir los errores detectados durante las pruebas - precisamente por el elemento de aleatoriedad. Aunque hay algún registro, no tiene toda la información (porque esto sería costoso computacionalmente y afectaría el desempeño de la prueba).
 
-Puede ser costoso implementar y mantener debido a la necesidad de tener personal capacitado y recursos dedicados para su uso. 
+* Puede ser costoso implementar estas pruebas la primera vez y también tenerlas actualizadas, debido a la necesidad de tener personal capacitado y recursos dedicados para su uso. 
