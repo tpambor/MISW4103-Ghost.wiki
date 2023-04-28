@@ -1,8 +1,8 @@
-Al implementar Monkey-Cypress permite presentar los pros y contras de utilizar estaherramienta de pruebas automatizadas: 
+Implementar Monkey-Cypress para hacer pruebas aleatorias en Ghost, nos permitió analizar algunos pros y contras de utilizar esta herramienta  (y otras similares) para pruebas automatizadas: 
 
 ## Pros: 
 
-Monkey es una herramienta que ayuda a la eficiencia ya que permite automatizar la generación de pruebas, lo que permitió ahorrar tiempo y recursos en comparación con las pruebas manuales. 
+Monkey es una herramienta que ayuda a la eficiencia en el proceso de pruebas, ya que permite automatizar la generación de pruebas, lo que permitió ahorrar tiempo y recursos en comparación con las pruebas manuales. 
 
 La cobertura ya que puede generar una gran cantidad de pruebas aleatorias, lo que aumenta la cobertura de prueba y la detección de errores. 
 
