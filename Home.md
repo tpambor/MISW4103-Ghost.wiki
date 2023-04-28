@@ -1,5 +1,6 @@
 Welcome to the MISW4103-Ghost wiki!
 
-### [Descripción De Resultados](Descripción-de-resultados)
+### [Descripción De Resultados Monkey cypress](Descripción-de-resultados)
 
+### [Descripción De Resultados RIPuppet](Descripción-de-resultados-RIPuppet)
 
