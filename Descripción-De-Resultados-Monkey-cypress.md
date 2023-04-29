@@ -4,6 +4,8 @@ Inicialmente se trató de ejecutar la herramienta Monkey-Cypress cambiando solo 
 
 Una vez realizados los ajustes necesarios se limitaba la ejecución por algunos eventos como scroll o que solo evaluaba la página de login sin poder ingresar, por lo que fue necesario realizar otros cambios.
 
+![image](https://user-images.githubusercontent.com/26026771/235313805-e45ef24c-529b-45be-abd5-103963bb72f0.png)
+
 Por lo tanto, para poder ejecutar adecuadamente la herramienta Monkey-Cypress se realizaron los siguientes ajustes:
 
 1. Primera opción:
@@ -20,8 +22,11 @@ Después de realizar estos ajustes se pudieron realizar diferentes pruebas, camb
 
 ![image](https://user-images.githubusercontent.com/26026771/235313533-7f8658c1-d800-43ff-aa58-d4d095a10dd2.png)
 
-Unas evidencias de la ejecución pueden encontrarse en la siguiente carpeta: https://github.com/tpambor/MISW4103-Ghost/tree/main/pruebas-exploratorias/results/monkey
+Se pudo observar que el tiempo para ejecutar aumentaba bastante cada vez que se incrementaba el número de eventos, aunque no fue tan eficaz porque, a pesar del tiempo invertido, muchas veces solo se quedaba en una página y por lo tanto no encontraba muchos errores. Unas evidencias de la ejecución pueden encontrarse en la siguiente carpeta: https://github.com/tpambor/MISW4103-Ghost/tree/main/pruebas-exploratorias/results/monkey
 
 Los errores propios de la aplicación Ghost que se pudieron identificar con esta herramienta fueron reportados como issues:
 * https://github.com/tpambor/MISW4103-Ghost/issues/15
 
+## Smart Monkey
+
+En cuanto a la ejecución de una versión un poco más controlada ("smart") de monkey-cypress, se pudo observar que
