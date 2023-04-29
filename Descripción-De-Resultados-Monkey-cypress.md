@@ -1,8 +1,12 @@
 **Contenido:**
 Configuración
+
 Ejecución
+
 Reporte de errores encontrados
+
 Smart Monkey
+
 
 ## Configuración
 
