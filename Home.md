@@ -19,6 +19,6 @@ A continuación se presentan los resultados del ejercicio de automatización con
 
 ### [Descripción De Resultados RIPuppet](Descripción-de-resultados-RIPuppet)
 
-### [Pros Contras Monkey-Cypress](Pros-Contras-de-las-Monkey---Cypress)
+### [Pros Contras Monkey-Cypress](Pros-Contras-Monkey-Cypress)
 
 ### [Pros Contras RIPuppet](Pros-Contras-RIPuppet)
