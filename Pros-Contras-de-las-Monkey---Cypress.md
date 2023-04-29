@@ -21,3 +21,6 @@ Implementar Monkey-Cypress para hacer pruebas aleatorias en Ghost, nos permitió
 * Es difícil reproducir los errores detectados durante las pruebas - precisamente por el elemento de aleatoriedad. Aunque hay algún registro, no tiene toda la información (porque esto sería costoso computacionalmente y afectaría el desempeño de la prueba).
 
 * Puede ser costoso implementar estas pruebas la primera vez y también tenerlas actualizadas, debido a la necesidad de tener personal capacitado y recursos dedicados para su uso. 
+
+* Los errores identificados son relativamente pocos y no tan significativos, considerando la cantidad de tiempo de máquina que se invierte. Por ejemplo, para una ejecución con 1000 eventos tardó alrededor de 30 minutos y no encontró errores porque se quedó la mayor parte del tiempo en la edición de un post.
+
