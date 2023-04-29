@@ -1,3 +1,9 @@
+**Contenido:**
+Configuración
+Ejecución
+Reporte de errores encontrados
+Smart Monkey
+
 ## Configuración
 
 Inicialmente se trató de ejecutar la herramienta Monkey-Cypress cambiando solo el archivo de configuración (monkey-config.json) con el URL de la aplicación Ghost (http://localhost:2368/ghost/), pero se encontraban diferentes errores lanzados por la propia herramienta - no por el sitio web - debidos a diferentes versiones de NodeJS y de Cypress. Por ejemplo:
