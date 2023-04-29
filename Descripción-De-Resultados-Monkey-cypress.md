@@ -1,1 +1,21 @@
- descripción  de  resultados
+Inicialmente se trató de ejecutar la herramienta Monkey-Cypress cambiando solo el archivo de configuración (monkey-config.json) con el URL de la aplicación Ghost (http://localhost:2368/ghost/), pero se encontraban diferentes errores lanzados por la propia herramienta - no por el sitio web - debidos a diferentes versiones de NodeJS y de Cypress. Una vez realizados los ajustes necesarios se limitaba la ejecución por algunos eventos como scroll o que solo evaluaba la página de login sin poder ingresar, por lo que fue necesario realizar otros cambios.
+
+Por lo tanto, para poder ejecutar adecuadamente la herramienta Monkey-Cypress se realizaron los siguientes ajustes:
+
+1. Primera opción:
+  * Actualizar la versión de cypress que aparece en el archivo "package.json" a la que se tiene instalada. Por ejemplo, a "4.11.0".
+  * Cambiar el archivo monkej.js para que no fallara al intentar hacer scroll en elementos que no lo permitían (usando la opción "ensureScrollable: false").
+  * Adicionar acciones concretas para realizar el login, antes de comenzar con los eventos aleatorios. Los cambios realizados pueden verse en el repositorio: https://github.com/tpambor/MISW4103-Ghost/commits/main/pruebas-exploratorias/herramientas/monkey-cypress
+
+2. Segunda opción:
+  * Usar la interfaz gráfica de Cypress (con el comando Cypress open) y abrir la carpeta de la herramienta para que se realizara la migración automática a la nueva versión de Cypress - en este caso la 12.
+  * Cambiar el archivo monkey.cy.js con el URL de la aplicación Ghost.
+  * Adicionar acciones concretas para realizar el login, antes de comenzar con los eventos aleatorios - las mismas que en la primera opción.
+  * Ejecutar este archivo directamente desde la interfaz gráfica de Cypress.
+
+Después de realizar estos ajustes se pudieron realizar diferentes pruebas, cambiando en cada oportunidad la distribución de los eventos o la cantidad de eventos que se deseaban ejecutar.
+
+Unas evidencias de la ejecución pueden encontrarse en la siguiente carpeta: https://github.com/tpambor/MISW4103-Ghost/tree/main/pruebas-exploratorias/results/monkey
+
+
+
