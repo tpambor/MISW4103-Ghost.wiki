@@ -1,3 +1,5 @@
+Usar RiPuppet para hacer pruebas sistemáticas ("ripper") en Ghost, nos permitió analizar algunos pros y contras de utilizar esta herramienta (y otras similares) para pruebas automatizadas:
+
 ## Pros: 
 
 * Las pruebas se generan y ejecutan rápidamente, en comparación con las pruebas manuales, lo que ahorra tiempo y recursos en la fase de pruebas. De esta manera se pueden aprovechar recursos de máquina que se tengan disponibles y también permite ahorrar costos, por no tener que realizar pruebas manuales repetidamente.
