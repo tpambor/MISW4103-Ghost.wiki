@@ -6,7 +6,7 @@ Usar Monkey-Cypress para hacer pruebas aleatorias en Ghost, nos permitió analiz
 
 * Aumenta la cobertura sobre la interfaz gráfica, ya que puede generar una gran cantidad de eventos aleatorios (clics, texto, navegación entre páginas, etc.), lo que permite cubrir aspectos que no son fáciles de imaginar para un tester. 
 
-* Es una herramienta escalable que genera un gran número de pruebas de forma rápida y eficiente, lo que es especialmente útil para proyectos de gran envergadura. 
+* Es una herramienta escalable que genera un gran número de eventos de forma rápida y eficiente, lo que es especialmente útil para proyectos de gran envergadura. 
 
 * Permite la identificación de errores, especialmente los relacionados con posibles entradas inválidas o acciones inesperadas del usuario.
 
