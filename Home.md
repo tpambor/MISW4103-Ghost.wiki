@@ -1,9 +1,12 @@
-<div align="center">**Pruebas Automatizadas de Software**
+<div align="center">
+**Pruebas Automatizadas de Software**
 Equipo #3
+
 Laura Alejandra Carrillo Guzmán​​
 Sandra Victoria Hurtado Gil​​
 Leidy Viviana Osorio Jimenez​​
-Tim Ulf Pambor​ </div>
+Tim Ulf Pambor​ 
+</div>
 
 A continuación se presentan los resultados del ejercicio de automatización con pruebas aleatorias ("monkey") y sistemáticas ("ripper") sobre la aplicación Ghost.
 
