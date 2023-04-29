@@ -22,3 +22,4 @@ Usar Monkey-Cypress para hacer pruebas aleatorias en Ghost, nos permitió analiz
 
 * Puede ser costoso implementar estas pruebas la primera vez y también tenerlas actualizadas, debido a la necesidad de tener personal capacitado y recursos dedicados para su uso. En nuestro caso, por ejemplo, fue necesario cambiar los archivos de configuración y también crear una función para hacer el login (para que no se quedara solo en esa página inicial). 
 
+* Se requiere un hardware más potente para ejecutar pruebas automatizadas, lo que puede aumentar los costos de infraestructura, tanto en procesamiento como en RAM.
