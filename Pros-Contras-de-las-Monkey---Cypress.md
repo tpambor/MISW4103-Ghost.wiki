@@ -1,4 +1,4 @@
-Implementar Monkey-Cypress para hacer pruebas aleatorias en Ghost, nos permitió analizar algunos pros y contras de utilizar esta herramienta  (y otras similares) para pruebas automatizadas: 
+Usar Monkey-Cypress para hacer pruebas aleatorias en Ghost, nos permitió analizar algunos pros y contras de utilizar esta herramienta  (y otras similares) para pruebas automatizadas: 
 
 ## Pros: 
 
