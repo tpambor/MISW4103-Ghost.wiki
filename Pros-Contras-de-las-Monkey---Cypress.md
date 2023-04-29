@@ -14,13 +14,11 @@ Implementar Monkey-Cypress para hacer pruebas aleatorias en Ghost, nos permitió
 
 * No garantiza que se cubran todos los posibles escenarios de prueba. Muchas veces, a pesar de generar muchos eventos aleatorios, su quedaba "atorado" en una página. Una forma de superar este problema es configurar apropiadamente la distribución de los eventos, por ejemplo, para que cambie de páginas (con "atrás" en el navegador) o aumentando la cantidad de eventos generados para que tenga más probabilidad de salir. 
 
-* No se detectaron errores muy específicos. Son errores generales, como que no está configurado una dimensión o un manejo de excepción, pero no se sabe específicamente por cuál entrada incorrecta o cuál campo, solo se identifica a veces la página donde se produce.
+* No se detectaron errores muy específicos. Son errores generales, como que no está configurado una dimensión o un manejo de excepción, pero no se sabe específicamente por cuál entrada incorrecta o cuál campo, solo se identifica a veces la página donde se produce. En general, los errores identificados son relativamente pocos y no tan significativos, considerando la cantidad de tiempo de máquina que se invierte. Por ejemplo, para una ejecución con 1000 eventos tardó alrededor de 30 minutos y no encontró errores porque se quedó la mayor parte del tiempo en la edición de un post.
 
 * Algunas pruebas generadas no fueron relevantes, por ejemplo al comienzo que se quedaba en la página de login y no podía hacer scroll.
 
 * Es difícil reproducir los errores detectados durante las pruebas - precisamente por el elemento de aleatoriedad. Aunque hay algún registro, no tiene toda la información (porque esto sería costoso computacionalmente y afectaría el desempeño de la prueba).
 
 * Puede ser costoso implementar estas pruebas la primera vez y también tenerlas actualizadas, debido a la necesidad de tener personal capacitado y recursos dedicados para su uso. 
-
-* Los errores identificados son relativamente pocos y no tan significativos, considerando la cantidad de tiempo de máquina que se invierte. Por ejemplo, para una ejecución con 1000 eventos tardó alrededor de 30 minutos y no encontró errores porque se quedó la mayor parte del tiempo en la edición de un post.
 
