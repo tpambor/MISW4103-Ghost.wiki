@@ -54,5 +54,6 @@ Al realizar la ejecución el programa identificaba un error porque se rechazaba 
 
 Esto no se reporta como error, porque se considera que es el comportamiento esperado de la aplicación.
 
-Aunque en algún momento de la ejecución también se queda mucho tiempo en una sola página, en general tuvo mayor cubrimiento que las pruebas monkey simples, y también adicionó validaciones complementarias como el tamaño de la página, manejo de cookies, etc.
+Aunque en algún momento de la ejecución también se queda mucho tiempo en una sola página, en general tuvo mayor cubrimiento que las pruebas monkey simples, y también adicionó validaciones complementarias como el tamaño de la página, borrar el almacenamiento local, etc.
 
+También se podrían obtener mejores resultados desactivando la limpieza de cookies, dado que éstas son obligatorias para navegar por la interfaz de administración.
