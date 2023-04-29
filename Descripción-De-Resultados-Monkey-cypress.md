@@ -1,3 +1,5 @@
+## Configuración
+
 Inicialmente se trató de ejecutar la herramienta Monkey-Cypress cambiando solo el archivo de configuración (monkey-config.json) con el URL de la aplicación Ghost (http://localhost:2368/ghost/), pero se encontraban diferentes errores lanzados por la propia herramienta - no por el sitio web - debidos a diferentes versiones de NodeJS y de Cypress. Por ejemplo:
 
 ![image](https://user-images.githubusercontent.com/26026771/235313413-a0cc338f-935b-4d7e-a0e6-0ffdc56530fd.png)
@@ -18,6 +20,8 @@ Por lo tanto, para poder ejecutar adecuadamente la herramienta Monkey-Cypress se
   * Cambiar el archivo monkey.cy.js con el URL de la aplicación Ghost.
   * Adicionar acciones concretas para realizar el login, antes de comenzar con los eventos aleatorios - las mismas que en la primera opción.
 
+##  Ejecución
+
 Después de realizar estos ajustes se pudieron realizar diferentes pruebas, cambiando en cada oportunidad la distribución de los eventos o la cantidad de eventos que se deseaban ejecutar. En alguna ocasión se bloqueó porque estaba usando demasiada RAM:
 
 ![image](https://user-images.githubusercontent.com/26026771/235313533-7f8658c1-d800-43ff-aa58-d4d095a10dd2.png)
@@ -26,6 +30,8 @@ Se pudo observar que el tiempo para ejecutar aumentaba bastante cada vez que se 
 ![image](https://user-images.githubusercontent.com/26026771/235314477-7afd03a2-28d0-4b8b-8e07-c991b09a6b09.png)
 
 Unas evidencias de la ejecución pueden encontrarse en la siguiente carpeta: https://github.com/tpambor/MISW4103-Ghost/tree/main/pruebas-exploratorias/results/monkey
+
+## Reporte de errores encontrados
 
 Los errores propios de la aplicación Ghost que se pudieron identificar con esta herramienta fueron reportados como issues:
 * https://github.com/tpambor/MISW4103-Ghost/issues/15
