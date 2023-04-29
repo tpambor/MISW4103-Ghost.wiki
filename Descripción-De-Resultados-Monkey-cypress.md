@@ -42,6 +42,7 @@ Unas evidencias de la ejecución pueden encontrarse en la siguiente carpeta: htt
 
 Los errores propios de la aplicación Ghost que se pudieron identificar con esta herramienta fueron reportados como issues:
 * https://github.com/tpambor/MISW4103-Ghost/issues/15
+* https://github.com/tpambor/MISW4103-Ghost/issues/18
 
 ## Smart Monkey
 
