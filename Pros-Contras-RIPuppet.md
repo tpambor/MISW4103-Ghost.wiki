@@ -8,7 +8,7 @@ Usar RiPuppet para hacer pruebas sistemáticas ("ripper") en Ghost, nos permiti�
 
 * Se realizan pruebas de todo el sitio web de manera sistemática y también combinado con algunos eventos aleatorios, lo que garantiza una cobertura mayor (por lo menos de la parte visual) para la aplicación.  En esto tiene una ventaja con respecto a las pruebas aleatorias, que no garantizan esta cobertura. 
 
-* Permite encontrar errores de navegación, configuración de los elementos de las páginas web, entre otros, lo que contribuye a mejorar la accesibilidad y usabilidad del sitio web.
+* Permite encontrar errores de navegación, configuración de los elementos de las páginas web, entre otros, gracias a los grafos de estados y transiciones de la GUI que el ripper genera. Esto contribuye a mejorar la accesibilidad y usabilidad del sitio web.
 
 ## Contras: 
 
