@@ -10,6 +10,8 @@ Leidy Viviana Osorio Jimenez​​
 
 Tim Ulf Pambor​ 
 
+***
+
 
 A continuación se presentan los resultados del ejercicio de automatización con pruebas aleatorias ("monkey") y sistemáticas ("ripper") sobre la aplicación Ghost.
 
