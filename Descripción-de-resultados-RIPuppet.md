@@ -12,6 +12,7 @@ Inicialmente se trató de ejecutar la herramienta RiPuppetCoursera cambiando sol
 Por lo tanto, se cambió el archivo index.js para incluir las acciones necesarias para hacer el login, antes de empezar la exploración sistemática. Los cambios realizados pueden verse en el repositorio: https://github.com/tpambor/MISW4103-Ghost/commits/main/pruebas-exploratorias/herramientas/RIPuppetCoursera
 
 Después de estos cambios la herramienta funcionó apropiadamente y realizó la exploración del sitio web de Ghost:
+
 ![image](https://user-images.githubusercontent.com/26026771/235317067-774a37d8-65f6-4882-b147-38568982cf33.png)
 
 Evidencias de una ejecución pueden encontrarse en: https://github.com/tpambor/MISW4103-Ghost/tree/main/pruebas-exploratorias/results/ripper
