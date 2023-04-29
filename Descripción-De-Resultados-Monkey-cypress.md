@@ -22,11 +22,22 @@ Después de realizar estos ajustes se pudieron realizar diferentes pruebas, camb
 
 ![image](https://user-images.githubusercontent.com/26026771/235313533-7f8658c1-d800-43ff-aa58-d4d095a10dd2.png)
 
-Se pudo observar que el tiempo para ejecutar aumentaba bastante cada vez que se incrementaba el número de eventos, aunque no fue tan eficaz porque, a pesar del tiempo invertido, muchas veces solo se quedaba en una página y por lo tanto no encontraba muchos errores. Unas evidencias de la ejecución pueden encontrarse en la siguiente carpeta: https://github.com/tpambor/MISW4103-Ghost/tree/main/pruebas-exploratorias/results/monkey
+Se pudo observar que el tiempo para ejecutar aumentaba bastante cada vez que se incrementaba el número de eventos, aunque no fue tan eficaz porque, a pesar del tiempo invertido, muchas veces solo se quedaba en una página y por lo tanto no encontraba muchos errores. 
+![image](https://user-images.githubusercontent.com/26026771/235314477-7afd03a2-28d0-4b8b-8e07-c991b09a6b09.png)
+
+Unas evidencias de la ejecución pueden encontrarse en la siguiente carpeta: https://github.com/tpambor/MISW4103-Ghost/tree/main/pruebas-exploratorias/results/monkey
 
 Los errores propios de la aplicación Ghost que se pudieron identificar con esta herramienta fueron reportados como issues:
 * https://github.com/tpambor/MISW4103-Ghost/issues/15
 
 ## Smart Monkey
 
-En cuanto a la ejecución de una versión un poco más controlada ("smart") de monkey-cypress, se pudo observar que
+Para la ejecución de una versión un poco más controlada ("smart") de monkey-cypress, también fue necesario hacer los ajustes previamente mencionados. 
+
+Al realizar la ejecución el programa identificaba un error porque se rechazaba una de las peticiones (403), pero se debía a que previamente había borrado las cookies y por lo tanto, al no encontrar la información del usuario, no contaba con permisos para realizar la acción.
+![image](https://user-images.githubusercontent.com/26026771/235314599-6a522e50-10ef-46c3-a452-c44a4d702679.png)
+
+Esto no se reporta como error, porque se considera que es el comportamiento esperado de la aplicación.
+
+Aunque en algún momento de la ejecución también se queda mucho tiempo en una sola página, en general tuvo mayor cubrimiento que las pruebas monkey simples, y también adicionó validaciones complementarias como el tamaño de la página, manejo de cookies, etc.
+
