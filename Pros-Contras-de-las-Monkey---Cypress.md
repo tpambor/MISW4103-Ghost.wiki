@@ -12,7 +12,7 @@ Implementar Monkey-Cypress para hacer pruebas aleatorias en Ghost, nos permitió
 
 ## Contras: 
 
-* No garantiza que se cubran todos los posibles escenarios de prueba. Muchas veces, a pesar de generar muchos eventos aleatorios, su quedaba "atorado" en una página. Una forma de superar este problema es configurar apropiadamente la distribución de los eventos, por ejemplo, para que cambie de páginas (con "atrás" en el navegador) o aumentando la cantidad de eventos generados para que tenga más probabilidad de salir. 
+* No garantiza que se logre una cobertura amplia del sitio web. Muchas veces, a pesar de generar muchos eventos aleatorios, su quedaba "atorado" en una página. Una forma de superar este problema es configurar apropiadamente la distribución de los eventos, por ejemplo, para que cambie de páginas (con "atrás" en el navegador) o aumentando la cantidad de eventos generados para que tenga más probabilidad de salir, pero de todas maneras no siempre se lograba aumentar la cobertura. 
 
 * No se detectaron errores muy específicos. Son errores generales, como que no está configurado una dimensión o un manejo de excepción. En general, los errores identificados son relativamente pocos y no tan significativos, considerando la cantidad de tiempo de máquina que se invierte. Por ejemplo, para una ejecución con 1000 eventos tardó alrededor de 30 minutos y no encontró errores porque se quedó la mayor parte del tiempo en la edición de un post.
 
