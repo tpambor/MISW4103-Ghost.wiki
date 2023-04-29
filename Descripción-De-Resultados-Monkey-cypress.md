@@ -47,6 +47,8 @@ Los errores propios de la aplicación Ghost que se pudieron identificar con esta
 
 Para la ejecución de una versión un poco más controlada ("smart") de monkey-cypress, también fue necesario hacer los ajustes previamente mencionados. 
 
+Después de esto se pudo ejecutar con normalidad. Evidencias de la ejecución se pueden encontrar en: https://github.com/tpambor/MISW4103-Ghost/tree/main/pruebas-exploratorias/results/smart-monkey
+
 Al realizar la ejecución el programa identificaba un error porque se rechazaba una de las peticiones (403), pero se debía a que previamente había borrado las cookies y por lo tanto, al no encontrar la información del usuario, no contaba con permisos para realizar la acción.
 ![image](https://user-images.githubusercontent.com/26026771/235315364-17030fce-662b-4ab2-aa85-ce0dcd245ecb.png)
 
