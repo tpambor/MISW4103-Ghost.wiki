@@ -15,7 +15,6 @@ Por lo tanto, para poder ejecutar adecuadamente la herramienta Monkey-Cypress se
   * Usar la interfaz gráfica de Cypress (con el comando Cypress open) y abrir la carpeta de la herramienta para que se realizara la migración automática a la nueva versión de Cypress - en este caso la 12.
   * Cambiar el archivo monkey.cy.js con el URL de la aplicación Ghost.
   * Adicionar acciones concretas para realizar el login, antes de comenzar con los eventos aleatorios - las mismas que en la primera opción.
-  * Ejecutar este archivo directamente desde la interfaz gráfica de Cypress.
 
 Después de realizar estos ajustes se pudieron realizar diferentes pruebas, cambiando en cada oportunidad la distribución de los eventos o la cantidad de eventos que se deseaban ejecutar. En alguna ocasión se bloqueó porque estaba usando demasiada RAM:
 
